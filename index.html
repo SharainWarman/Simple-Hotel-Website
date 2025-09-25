@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunrise Hotel - Luxury Accommodations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!--Navigation bar-->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <div class="logo navbar-brand d-flex align-items-center">
+                    <img src="./images/sunrise.jpg" alt="Sunrise Hotel Logo" class="me-2" style="border-radius: 100%;">
+                    <h1 class="h5 mb-0">Sunrise Hotel</h1>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./room.html">Rooms & Facilities</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./dining.html">Dining & Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./Testimonials.html">Testimonials</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <!-- hotel name -->
+            <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="banner"
+                            style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./images/hotel.jpg'); background-size: cover;">
+                            <div class="banner-content container text-center text-white">
+                                <h2 class="display-4 fw-bold">Welcome to Sunrise Hotel</h2>
+                                <p class="lead">Experience luxury and comfort with breathtaking views</p>
+                                <a href="./room.html" class="btn btn-primary btn-lg mt-3">Explore Our Rooms</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="banner"
+                            style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./images/lux.webp'); background-size: cover;">
+                            <div class="banner-content container text-center text-white">
+                                <h2 class="display-4 fw-bold">Summer Specials</h2>
+                                <p class="lead">Enjoy 20% off on all room bookings this season</p>
+                                <a href="./contact.html" class="btn btn-primary btn-lg mt-3">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+            <div class="container py-5">
+                <!--Rooms -->
+                <section class="mb-5">
+                    <div class="section-title text-center mb-5">
+                        <h2 class="display-5 fw-bold">Featured Rooms & Suites</h2>
+                        <p class="lead">Luxurious accommodations for every traveler</p>
+                    </div>
+
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <img src="./images/deluxe.jpeg" class="card-img-top" alt="Deluxe Room" height="220">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">Deluxe Room</h3>
+                                    <p class="card-text">Spacious room with king-sized bed and panoramic views</p>
+                                    <p class="price fw-bold text-primary">From $199/LKR 64,000 per night</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <a href="./room.html" class="btn btn-outline-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <img src="./images/excat.jpg" class="card-img-top" alt="Executive Suite" height="220px">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">Executive Suite</h3>
+                                    <p class="card-text">Luxurious suite with separate living area and premium amenities
+                                    </p>
+                                    <p class="price fw-bold text-primary">From $299/LKR 98,000 per night</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <a href="./room.html" class="btn btn-outline-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <img src="./images/fam.jpeg" class="card-img-top" alt="Family Room" height="220px">
+                                <div class="card-body">
+                                    <h3 class="card-title h5">Family Room</h3>
+                                    <p class="card-text">Perfect for families with connecting rooms and kid-friendly
+                                        amenities</p>
+                                    <p class="price fw-bold text-primary">From $249/LKR 81,500 per night</p>
+                                </div>
+                                <div class="card-footer bg-transparent border-0 pb-3">
+                                    <a href="./room.html" class="btn btn-outline-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Special Offers -->
+                <section class="my-5 py-4 bg-light rounded-3">
+                    <div class="container">
+                        <div class="section-title text-center mb-5">
+                            <h2 class="display-5 fw-bold">Special Offers</h2>
+                            <p class="lead">Exclusive deals for our valued guests</p>
+                        </div>
+
+                        <div class="row row-cols-1 row-cols-md-2 g-4">
+                            <div class="col">
+                                <div class="card h-100 border-0 shadow">
+                                    <img src="./images/offer.png" class="card-img-top" alt="Summer Promotion">
+                                    <div class="card-body">
+                                        <h3 class="card-title h5">Summer Escape</h3>
+                                        <p class="card-text">Enjoy 20% off on all room bookings for stays in November
+                                            and December</p>
+                                    </div>
+                                    <div class="card-footer bg-transparent border-0">
+                                        <a href="./contact.html" class="btn btn-primary">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col">
+                                <div class="card h-100 border-0 shadow">
+                                    <img src="./images/honeymoon.png" class="card-img-top" alt="Honeymoon Package">
+                                    <div class="card-body">
+                                        <h3 class="card-title h5">Romantic Getaway</h3>
+                                        <p class="card-text">Special honeymoon package with champagne and couple's spa
+                                            treatment</p>
+                                    </div>
+                                    <div class="card-footer bg-transparent border-0">
+                                        <a href="./contact.html" class="btn btn-primary">Book Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <h3 class="h5 mb-3">Contact Us</h3>
+                    <p>No. 101, Beachside Avenue,</br>
+                        Marine Drive, Colombo 03,</br>
+                        Sri Lanka.</p>
+                    <p>Phone: +94 11 555 1234</p>
+                    <p>Email: info@sunrisehotel.lk</p>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <h3 class="h5 mb-3">Follow Us</h3>
+                    <div class="social-links d-flex flex-wrap gap-2">
+                        <a href="#" class="btn btn-outline-light btn-sm" aria-label="Facebook">Facebook</a>
+                        <a href="#" class="btn btn-outline-light btn-sm" aria-label="Instagram">Instagram</a>
+                        <a href="#" class="btn btn-outline-light btn-sm" aria-label="Twitter">Twitter</a>
+                        <a href="#" class="btn btn-outline-light btn-sm" aria-label="LinkedIn">LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <h3 class="h5 mb-3">Newsletter</h3>
+                    <p class="small">Subscribe to our newsletter for special offers</p>
+                    <form>
+                        <div class="mb-2">
+                            <label for="newsletter-email" class="form-label visually-hidden">Email</label>
+                            <input type="email" class="form-control form-control-sm" id="newsletter-email"
+                                name="newsletter-email" placeholder="Your email" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-sm w-100">Subscribe</button>
+                    </form>
+                </div>
+
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <h3 class="h5 mb-3">Quick Contact</h3>
+                    <form>
+                        <div class="mb-2">
+                            <label for="footer-name" class="form-label visually-hidden">Name</label>
+                            <input type="text" class="form-control form-control-sm" id="footer-name" name="footer-name"
+                                placeholder="Your name" required>
+                        </div>
+                        <div class="mb-2">
+                            <label for="footer-email" class="form-label visually-hidden">Email</label>
+                            <input type="email" class="form-control form-control-sm" id="footer-email"
+                                name="footer-email" placeholder="Your email" required>
+                        </div>
+                        <div class="mb-2">
+                            <label for="footer-subject" class="form-label visually-hidden">Subject</label>
+                            <input type="text" class="form-control form-control-sm" id="footer-subject"
+                                name="footer-subject" placeholder="Subject" required>
+                        </div>
+                        <div class="mb-2">
+                            <label for="footer-message" class="form-label visually-hidden">Message</label>
+                            <textarea class="form-control form-control-sm" id="footer-message" name="footer-message"
+                                rows="2" placeholder="Your message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-outline-light btn-sm w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 pt-3 border-top">
+                <p class="small mb-0">&copy; 2025 Sunrise Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
